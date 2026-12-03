@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "texts": [
+    {
+      "title": "Classic Alice in Wonderland Part 01 - Down the rabbit hole",
+      "difficulty": 4,
+      "files": [
+        {
+          "name": "Classic Alice in Wonderland Part 01 - Down the rabbit hole.txt",
+          "url": "texts/classic-alice-in-wonderland-part-01-down-the-rabbit-hole.bin",
+          "sha256": "9c4b78edc32d80fe9a85a34af49ade8382f3b4a7734c9086f368c0322fac6fe2",
+          "size": 88247
+        },
+        {
+          "name": "Classic Alice in Wonderland Part 01 - Down the rabbit holeInfo.txt",
+          "url": "texts/classic-alice-in-wonderland-part-01-down-the-rabbit-holeinfo.bin",
+          "sha256": "34348a13f2cdb1c970a6c86b20dd945d37dbfe6bffa30d83c180d00f8f1f44a1",
+          "size": 5248
+        }
+      ]
+    }
+  ]
+}

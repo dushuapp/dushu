@@ -18,6 +18,24 @@
           "size": 5248
         }
       ]
+    },
+    {
+      "title": "News 3 December 2026",
+      "difficulty": 0,
+      "files": [
+        {
+          "name": "News 3 December 2026.txt",
+          "url": "texts/news-3-december-2026.bin",
+          "sha256": "f9e160bd369d85a790e5a523a567605608cf307de496c936a9aee169ff0f64a0",
+          "size": 20624
+        },
+        {
+          "name": "News 3 December 2026Info.txt",
+          "url": "texts/news-3-december-2026info.bin",
+          "sha256": "66b9863b508681f70734d3cc7c88d1c4b127e7b5db150f96bf8df12f073e65ce",
+          "size": 3106
+        }
+      ]
     }
   ]
 }
